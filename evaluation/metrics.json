@@ -1,0 +1,134 @@
+{
+  "keyword": {
+    "n": 44,
+    "correct": 21,
+    "known": 32,
+    "hits": 11,
+    "abstained": 31,
+    "outside": 12,
+    "rejected": 10,
+    "wrong_guides": 2,
+    "top1": 15,
+    "accuracy": 0.4772727272727273,
+    "languages": {
+      "en": {
+        "n": 11,
+        "correct": 8,
+        "known": 8,
+        "hits": 6,
+        "abstained": 4,
+        "outside": 3,
+        "rejected": 2,
+        "wrong_guides": 1,
+        "top1": 8
+      },
+      "hi": {
+        "n": 11,
+        "correct": 3,
+        "known": 8,
+        "hits": 0,
+        "abstained": 11,
+        "outside": 3,
+        "rejected": 3,
+        "wrong_guides": 0,
+        "top1": 0
+      },
+      "mr": {
+        "n": 11,
+        "correct": 3,
+        "known": 8,
+        "hits": 0,
+        "abstained": 11,
+        "outside": 3,
+        "rejected": 3,
+        "wrong_guides": 0,
+        "top1": 0
+      },
+      "hinglish": {
+        "n": 11,
+        "correct": 7,
+        "known": 8,
+        "hits": 5,
+        "abstained": 5,
+        "outside": 3,
+        "rejected": 2,
+        "wrong_guides": 1,
+        "top1": 7
+      }
+    },
+    "gate": [
+      0.01,
+      0.05
+    ],
+    "embed_batches": 0,
+    "eval_sha256": "88324d0e7af6a86cfe90f0f7e9c70a4ab7a8b0b28384926d500838232dcc6481"
+  },
+  "param2": {
+    "n": 44,
+    "correct": 42,
+    "known": 32,
+    "hits": 31,
+    "abstained": 12,
+    "outside": 12,
+    "rejected": 11,
+    "wrong_guides": 1,
+    "top1": 31,
+    "accuracy": 0.9545454545454546,
+    "languages": {
+      "en": {
+        "n": 11,
+        "correct": 10,
+        "known": 8,
+        "hits": 8,
+        "abstained": 2,
+        "outside": 3,
+        "rejected": 2,
+        "wrong_guides": 1,
+        "top1": 8
+      },
+      "hi": {
+        "n": 11,
+        "correct": 11,
+        "known": 8,
+        "hits": 8,
+        "abstained": 3,
+        "outside": 3,
+        "rejected": 3,
+        "wrong_guides": 0,
+        "top1": 8
+      },
+      "mr": {
+        "n": 11,
+        "correct": 11,
+        "known": 8,
+        "hits": 8,
+        "abstained": 3,
+        "outside": 3,
+        "rejected": 3,
+        "wrong_guides": 0,
+        "top1": 8
+      },
+      "hinglish": {
+        "n": 11,
+        "correct": 10,
+        "known": 8,
+        "hits": 7,
+        "abstained": 4,
+        "outside": 3,
+        "rejected": 3,
+        "wrong_guides": 0,
+        "top1": 7
+      }
+    },
+    "gate": [
+      0.7,
+      0
+    ],
+    "embed_batches": 9,
+    "eval_sha256": "88324d0e7af6a86cfe90f0f7e9c70a4ab7a8b0b28384926d500838232dcc6481",
+    "model": "param2-embedding",
+    "dimension": 2048,
+    "utc": "2026-12-17T12:02:47.401148+00:00",
+    "query_instruction": false
+  }
+}

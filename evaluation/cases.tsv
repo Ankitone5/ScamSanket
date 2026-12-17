@@ -1,0 +1,61 @@
+split	lang	expected	text
+dev	en	sim	The caller says my mobile number will be disconnected if I do not update my KYC now.
+dev	hi	parcel	कूरियर में अवैध सामान के आरोप में वीडियो कॉल पर पैसे माँगे गए।
+dev	mr	receive	पैसे मिळण्यासाठी खरेदीदाराने मला कोड स्कॅन करायला सांगितले.
+dev	hinglish	power	Aaj raat bijli katne wali hai bol kar phone pe payment mangi.
+dev	hi	tower	जमीन पर टावर का किराया देने से पहले आवेदन शुल्क माँगा।
+dev	mr	relative	मुलाला पोलीस ठाण्यातून सोडवण्यासाठी कोणीतरी पैसे मागितले.
+dev	en	remote	Customer support asked me to install a screen sharing app to reverse a transaction.
+dev	hinglish	invest	Trading group mein pakka munafa bolke paisa dalne ko kaha.
+dev	en	none	I ordered groceries for delivery after work.
+dev	hi	none	स्कूल से छुट्टी का समय आया है।
+dev	mr	none	रेल्वेचे वेळापत्रक कुठे मिळेल?
+dev	hinglish	none	Mera parcel ghar pahunch gaya hai.
+dev	en	none	My mobile bill was paid yesterday and I downloaded the receipt.
+dev	hi	none	माँ ने मुझे शाम को घर बुलाया है।
+dev	mr	none	दिवसभर वीज नव्हती म्हणून मी तक्रार नोंदवली.
+dev	hinglish	none	Exam ke liye form bharne ki last date kya hai?
+test	en	sim	Someone claiming to be a telecom official threatened to block my phone service unless I confirmed my documents.
+test	hi	sim	दूरसंचार विभाग के नाम पर मेरी सभी सिम बंद करने की धमकी दी और तुरंत पहचान जाँचने को कहा।
+test	mr	sim	फोनवर कागदपत्रांची खात्री केली नाही तर माझे मोबाइल कनेक्शन बंद करतील म्हणाले.
+test	hinglish	sim	TRAI ka naam leke bole abhi details do warna mera number band ho jayega.
+test	en	parcel	Customs says drugs were found in a package linked to me and I must stay on camera and pay to avoid arrest.
+test	hi	parcel	मेरे नाम के पार्सल में नशीला पदार्थ बताकर मुझे कैमरा चालू रखने और पैसा भेजने को कहा।
+test	mr	parcel	माझ्या नावाच्या पाकिटात अमली पदार्थ आहेत असे सांगून कॅमेऱ्यासमोर बसवले आणि पैसे मागितले.
+test	hinglish	parcel	Police bol rahi hai courier mein galat samaan hai, video chalu rakho aur mamla khatam karne ke paise do.
+test	en	receive	I sold my desk and the buyer wants my payment PIN entered after scanning their code so I can collect the money.
+test	hi	receive	पुराना फोन खरीदने वाला कह रहा है कि पैसा पाने के लिए उसका क्यूआर स्कैन करके पिन डालना होगा।
+test	mr	receive	जुनी सायकल विकली. पैसे जमा होण्यासाठी समोरच्या माणसाने त्याचा क्यूआर स्कॅन करून पिन टाका असे सांगितले.
+test	hinglish	receive	Buyer bolta hai uska QR scan karke PIN daalu tab mere account me paise aayenge.
+test	en	power	A text says my electricity connection ends this evening and gives a new number to settle an overdue bill.
+test	hi	power	मैसेज में लिखा है आज शाम बकाया नहीं चुकाया तो घर की बिजली काट देंगे और एक अनजान नंबर दिया है।
+test	mr	power	थकलेले बिल लगेच भरा नाही तर रात्री घरचा वीजपुरवठा बंद होईल असा संदेश आला.
+test	hinglish	power	Light ka bill pending bataya aur bola iss link se bharo nahi toh aaj line kaat denge.
+test	en	tower	They promise a monthly lease for a cellphone mast on our farm but want a processing fee up front.
+test	hi	tower	खेत पर मोबाइल टावर लगाने के बदले हर महीने किराया मिलेगा लेकिन पहले रजिस्ट्रेशन के पैसे माँग रहे हैं।
+test	mr	tower	गच्चीवर मोबाइल मनोरा बसवून भाडे देऊ म्हणतात पण आधी नोंदणीचे पैसे मागितले.
+test	hinglish	tower	Chhat pe network tower ka rent milega bolke pehle registration fees maang rahe hain.
+test	en	relative	A stranger claiming to be a policeman demanded cash to let my daughter go after a supposed road accident.
+test	hi	relative	फोन पर एक आदमी ने खुद को पुलिसवाला कहा। बोला मेरे बेटे को पकड़ लिया है और छोड़ने के पैसे चाहिए।
+test	mr	relative	भावाला अपघाताचा आरोप लावून पकडले आहे असे सांगून सुटकेसाठी फोनवर रक्कम मागितली.
+test	hinglish	relative	Fake lag raha hai, inspector bola mera beta thane mein hai aur use chhodne ke liye paise mangta hai.
+test	en	remote	An adviser says they need to see and control my screen to sort out a failed bank transfer.
+test	hi	remote	रिफंड के लिए कस्टमर केयर वाला एक ऐप डाउनलोड करके फोन की स्क्रीन दिखाने को बोल रहा है।
+test	mr	remote	अडकलेले पैसे परत देण्यासाठी मदत केंद्राने ॲप टाकून फोनचा स्क्रीन दाखवायला सांगितला.
+test	hinglish	remote	Refund ke liye support wale ne app install karwa ke screen share karne ko bola.
+test	en	invest	A private chat group guarantees huge returns if I fund their stock trading account today.
+test	hi	invest	ऑनलाइन समूह वाले अपने शेयर ऐप में रकम जमा करने पर तय मुनाफे की गारंटी देते हैं।
+test	mr	invest	समूहात शेअर बाजारातून हमखास दुप्पट परतावा मिळेल म्हणत त्यांच्या ॲपमध्ये रक्कम भरण्यास सांगत आहेत.
+test	hinglish	invest	Shares wale group ne unke platform mein deposit karne par double return ki guarantee di.
+test	en	none	The shopkeeper displayed a QR code for me to pay for groceries at the counter.
+test	en	none	Our neighbours are coming over for dinner.
+test	en	none	I got a parcel tracking update saying it reached the sorting centre.
+test	hi	none	मैंने बिजली का बिल भर दिया और रसीद डाउनलोड कर ली।
+test	hi	none	आज गाँव की बस कितने बजे आती है?
+test	hi	none	मेरी बहन ने वीडियो कॉल पर मुझे अपना नया घर दिखाया।
+test	mr	none	आज आमच्या गावात पाऊस पडणार का?
+test	mr	none	दुकानातून नवीन सिम घेतले आणि पावती मिळाली.
+test	mr	none	माझ्या खात्यात पगार जमा झाल्याचा संदेश आला.
+test	hinglish	none	Office meeting me apni presentation ka screen share karna hai.
+test	hinglish	none	Kal Mumbai se Bhopal ki train hai.
+test	hinglish	none	Maine khud broker se mutual fund ka statement manga.
